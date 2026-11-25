@@ -1,0 +1,22 @@
+Text: The amazing movie won many awards
+Layers: 6. Heads per layer: 12.
+
+Mean maximum key weight for each query, head 0:
+Layer 0: 0.354
+Layer 3: 0.654
+Layer 5: 0.680
+Layer 5 has the highest mean peak weight of the three.
+
+Strongest key for the query 'movie' in layer 0:
+Head 0: [SEP] (0.206)
+Head 1: [SEP] (0.501)
+Head 2: amazing (0.493)
+Head 3: amazing (0.706)
+Head 4: [CLS] (0.538)
+Head 5: [SEP] (0.334)
+Head 6: awards (0.363)
+Head 7: awards (0.407)
+
+Text: This movie was absolutely terrible and I hated it
+Layer 5, head 0. Strongest key for 'terrible': [SEP] (0.866).
+Among the other words, movie has the highest weight (0.061).
