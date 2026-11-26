@@ -1,0 +1,12 @@
+Baseline on held-out test (800 texts)
+
+              precision    recall  f1-score   support
+
+    Negative     0.8273    0.8390    0.8331       354
+    Positive     0.8707    0.8610    0.8658       446
+
+    accuracy                         0.8512       800
+   macro avg     0.8490    0.8500    0.8495       800
+weighted avg     0.8515    0.8512    0.8514       800
+
+Macro F1: 0.8495
