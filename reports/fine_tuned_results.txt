@@ -1,0 +1,4 @@
+Fine-tuning (2560 training, 640 validation texts)
+Epoch 1/3 | Train loss: 0.4452 | Validation accuracy: 0.8641 | Validation macro F1: 0.8637
+Epoch 2/3 | Train loss: 0.2108 | Validation accuracy: 0.8781 | Validation macro F1: 0.8770
+Epoch 3/3 | Train loss: 0.0911 | Validation accuracy: 0.8562 | Validation macro F1: 0.8535
