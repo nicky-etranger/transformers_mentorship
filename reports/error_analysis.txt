@@ -1,0 +1,24 @@
+Fine-tuned model error analysis
+Total errors: 87/800 (10.9%)
+False positives: 54/354 (15.3%)
+False negatives: 33/446 (7.4%)
+Mean length of all texts: 51.6 characters
+Mean length of misclassified texts: 53.9 characters
+
+Error rates by wording
+Negation (no, not, never, n't): 7/68 (10.3%) with markers, 80/732 (10.9%) without
+Contrast (but, however, although, though, yet, despite): 4/38 (10.5%) with markers, 83/762 (10.9%) without
+
+False positive examples
+- between the artificial structure (true: Negative, predicted: Positive)
+- what 's needed so badly but what is virtually absent here is either a saving dark humor or the feel of poetic tragedy . (true: Negative, predicted: Positive)
+- , all-over-the-map movie would be a lot better if it pared down its plots and characters to a few rather than dozens ... or if it were subtler ... or if it had a sense of humor . (true: Negative, predicted: Positive)
+- you see the movie and you think , zzzzzzzzz . (true: Negative, predicted: Positive)
+- undisciplined (true: Negative, predicted: Positive)
+
+False negative examples
+- a pulpy concept that , in many other hands would be completely forgettable (true: Positive, predicted: Negative)
+- eclipses (true: Positive, predicted: Negative)
+- think of a film more cloyingly (true: Positive, predicted: Negative)
+- the paranoid claustrophobia of a submarine movie with the unsettling spookiness of the supernatural -- why did n't hollywood think of this sooner ? (true: Positive, predicted: Negative)
+- the leanest and meanest (true: Positive, predicted: Negative)
